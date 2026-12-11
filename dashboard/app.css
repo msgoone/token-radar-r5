@@ -1,0 +1,30 @@
+*{box-sizing:border-box}body{margin:0;background:#070b14;color:#dbe4f3;font:14px/1.45 system-ui,sans-serif}
+header{padding:18px 22px 10px;border-bottom:1px solid #1b2740}
+.hero{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+h1{margin:0;font-size:30px;letter-spacing:3px;color:#ffb02e}
+.sub{max-width:640px;color:#9fb2cc;margin:6px 0}
+.countline{font-family:ui-monospace,monospace;color:#7ee2a8;margin:4px 0}
+.hero-stats{display:flex;gap:12px}
+.stat{background:#0d1526;border:1px solid #1b2740;border-radius:10px;padding:10px 14px;min-width:118px}
+.stat b{display:block;font-size:20px;color:#fff;font-family:ui-monospace,monospace}
+.stat span{color:#8aa0bf;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.controls{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.controls input[type=search],.controls select{background:#0d1526;color:#dbe4f3;border:1px solid #26365a;border-radius:8px;padding:7px 10px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0}
+.boardwrap{overflow:auto;max-height:calc(100vh - 210px)}
+table{width:100%;border-collapse:collapse;font-family:ui-monospace,monospace;font-size:12px}
+th{position:sticky;top:0;background:#0d1526;color:#8aa0bf;text-align:left;padding:8px 7px;cursor:pointer;white-space:nowrap}
+td{padding:6px 7px;border-bottom:1px solid #121d33;white-space:nowrap}
+tbody tr{cursor:pointer}tbody tr:hover{background:#0e1930}tbody tr.sel{background:#16264a}
+.num{text-align:right}th.num{text-align:right}
+.badge{background:#ffb02e;color:#111;border-radius:4px;padding:1px 5px;font-size:10px;font-weight:700}
+.bar{height:5px;background:#1b2740;border-radius:3px;margin-top:3px}.bar i{display:block;height:5px;background:#ffb02e;border-radius:3px}
+.oddsbar i{background:#7ee2a8}
+.up{color:#7ee2a8}.down{color:#ff7a7a}
+.detail{border-left:1px solid #1b2740;padding:16px;background:#0a1120;overflow:auto;max-height:calc(100vh - 210px)}
+.detail h2{margin:0 0 4px;color:#fff}.hint{color:#8aa0bf}
+.decomp{background:#0d1526;border:1px solid #26365a;border-radius:10px;padding:12px;font-family:ui-monospace,monospace}
+.decomp b{color:#ffb02e}
+.detail ol{padding-left:18px}.detail li{margin:8px 0;color:#c4d2e8}
+.method{grid-column:1/-1;padding:16px 22px;border-top:1px solid #1b2740;color:#9fb2cc;max-width:1100px}
+.method b{color:#dbe4f3}

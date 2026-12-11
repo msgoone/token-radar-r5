@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Token Radar — Expected Value = Value if Launched × Launch Odds</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header>
+  <div class="hero">
+    <div>
+      <h1>TOKEN RADAR</h1>
+      <p class="sub">198 pre-token protocols ranked by <b>expected value</b> = value if launched × launch odds — both halves fitted on the snapshot, tested held-out twice.</p>
+      <p class="countline" id="countline"></p>
+    </div>
+    <div class="hero-stats" id="heroStats"></div>
+  </div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search protocol…">
+    <select id="cat"><option value="">All categories</option></select>
+    <label>Min odds <input id="minOdds" type="range" min="0" max="80" value="0"> <span id="minOddsV">0%</span></label>
+    <label><input id="watchOnly" type="checkbox"> Watchlist only</label>
+  </div>
+</header>
+<main>
+  <section class="boardwrap">
+    <table id="board">
+      <thead><tr>
+        <th data-k="rank">#</th><th data-k="name">Protocol</th><th data-k="category">Category</th>
+        <th data-k="tvl_usd" class="num">TVL</th><th data-k="change_7d" class="num">7d</th>
+        <th data-k="value_usd" class="num">Value if launched</th><th data-k="odds" class="num">Odds</th>
+        <th data-k="expected_usd" class="num">Expected</th><th>Rank 80%</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+  <aside id="detail" class="detail"><p class="hint">Click a row for the decomposition and its farm plan.</p></aside>
+  <section class="method" id="method"></section>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body></html>
